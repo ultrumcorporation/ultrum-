@@ -607,6 +607,25 @@ textarea.in{display:block;box-sizing:border-box;resize:none;min-height:64px;marg
 .zp.off{border-color:#e0654f;box-shadow:0 22px 50px #0008,0 0 0 4px #e0654f44}
 @media(min-width:900px){.touring .dr{bottom:0}}
 
+/* ===== v13 · toque no celular, tela final rolável, telas pequenas (iPhone 8, SE e menores) ===== */
+.dock.m-center{pointer-events:auto;touch-action:pan-y;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+.dock.fin{padding-bottom:calc(12px + var(--sb))}
+.dock.fin .bb{position:sticky;bottom:calc(6px + var(--sb));z-index:3;padding:22px 0 4px;background:linear-gradient(180deg,transparent,#01040c 40%)}
+.dock.fin .ub.big{min-height:52px;font-size:15.5px}.dock.fin .ub.q{min-height:42px}
+@media(max-width:400px){
+.qc{flex-direction:column;gap:6px;padding:9px}.qc div{padding-right:0}.qi{width:34px;height:34px;border-radius:11px}.qi svg{width:22px;height:22px}.qc b{font-size:12.5px}.qc div span{font-size:11px;line-height:1.35}
+.m-center .rc.q{gap:6px}.qh{font-size:15px}.dock.fin .say p{font-size:14.5px}.rs{font-size:12px}}
+@media(max-height:700px){
+.dock.m-center{padding-top:calc(12px + var(--st))}.dock.st .ub.big.pri{min-height:54px;font-size:16px}.m-center .bb{margin-top:14px}
+.hd{font-size:clamp(28px,8.4vw,40px)}.m-center .say p{font-size:16px}.m-center .orbw{margin-bottom:14px}
+.dr{overflow-y:auto}.items{flex:0 0 auto;overflow:visible}}
+@media(max-height:620px){.dock.m-dock .say p{font-size:14px}.dock.m-dock .asst{gap:6px 10px;padding:10px 12px 12px 10px}.dock.m-dock .sym{width:38px;height:38px}}
+@media(max-width:360px){
+.hero h1{font-size:34px}.hero p{font-size:15px}.chip{padding:9px 12px;font-size:12px}.btn{padding:0 20px;min-height:48px;font-size:14px}
+.sh h2{font-size:27px}.panel{padding:20px}.how-l li{padding:12px}.nav{height:62px}.nav>button{font-size:10px}.nav .mid{width:62px;height:62px}
+.cbar{padding-right:14px;gap:9px}.cbar strong{font-size:16px}.cb-t b{font-size:14px}.cb h3{font-size:13px}.pr{font-size:12.5px;padding:7px 9px}.add{width:40px;height:40px}
+.pd{border-radius:26px 26px 0 0}.stc{padding:12px 14px}.demo{font-size:11px}}
+
 </style>
 
 </head>
@@ -970,7 +989,7 @@ const SC=[
  ev:[{at:0,fn:()=>sq(async(w,my)=>{spot(g("#grid .card"),{dur:700});await hMove(g("#grid .card .add"),{dur:1100});await w(100);await hTap();const c=$("#grid .card");add(c.dataset.id,1,c.querySelector(".cs").getBoundingClientRect());await w(500);hHide()})}]},
 {a:"whatsapp",n:4,lab:"WhatsApp",hold:3200,h:"E o pedido chega <b>organizado no seu WhatsApp</b>: nome, itens e total. Menos conversa para entender o que o cliente quer.",
  ev:[{at:0,fn:()=>sq(async(w,my)=>{$("#fn").value=$("#fo").value="";demoCart();await hMove(g("#cartTop"),{dur:1000});await hTap();drawer(true);dr.scrollTop=0;sfx.whoosh();await w(600);
- await dsc("#fn");await hMove(g("#fn"),{dur:800,fx:.92});await hTap();await typeIn($("#fn"),"Mariana",105);await w(150);
+ await dsc("#fn");await hMove(g("#fn"),{dur:800,fx:.92});await hTap();await typeIn($("#fn"),"Thayssa",105);await w(150);
  await dsc("#fo");await hMove(g("#fo"),{dur:500,fx:.92});await hTap();await typeIn($("#fo"),"Entregar na Rua Exemplo, 123",45);await w(200);
  await dsc("#send");await hMove(g("#send"),{dur:600});await hTap();$("#pvw").classList.add("tour");$("#send").click();hHide();$$(".fd").forEach(x=>x.classList.remove("fd"));sfx.print();setTimeout(()=>{if(my===tok)sfx.ok()},1500)})}]},
 {a:"endereco",n:5,lab:"Localização",hold:500,h:"<b>Sua localização será aqui!</b> Endereço claro, para o cliente não se perder.",
