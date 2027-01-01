@@ -595,7 +595,7 @@ textarea.in{display:block;box-sizing:border-box;resize:none;min-height:64px;marg
 .ldm:after{content:"";position:absolute;inset:-46%;border-radius:50%;border:1px dashed #5b82df55;animation:usp 16s linear infinite reverse}
 .ld-wordmark{animation:wmIn 1.3s .2s var(--eo) both,wmSheen 2.4s 1.5s linear infinite}
 @keyframes wmIn{from{opacity:0;clip-path:inset(0 100% 0 0);letter-spacing:.55em}to{opacity:1;clip-path:inset(0 0 0 0);letter-spacing:.24em}}
-.ld .lb i{animation:ldb 2.9s .1s linear forwards}
+.ld .lb i{animation:ldb 1.3s .1s linear forwards}
 .ldp{margin-top:12px;font:600 12px Poppins,system-ui,sans-serif;letter-spacing:.2em;color:#8fa9dd;font-variant-numeric:tabular-nums;animation:up 1s .8s var(--eo) both}
 
 /* ===== v11 · destaque aplicado no próprio elemento ===== */
@@ -626,6 +626,44 @@ textarea.in{display:block;box-sizing:border-box;resize:none;min-height:64px;marg
 .cbar{padding-right:14px;gap:9px}.cbar strong{font-size:16px}.cb-t b{font-size:14px}.cb h3{font-size:13px}.pr{font-size:12.5px;padding:7px 9px}.add{width:40px;height:40px}
 .pd{border-radius:26px 26px 0 0}.stc{padding:12px 14px}.demo{font-size:11px}}
 
+/* ===== v14 · leveza: sem brilhos, sem blur ===== */
+.dot,.eb i{animation:none!important;box-shadow:none}
+.say p b,.m-dock .say p b,.m-center .say p b,.trg,.dock.m-dock .say p{text-shadow:none!important}
+.ldm,.pinw .i,#hand svg,.rcp{filter:none!important}
+.ld:before,.ldm:before,.ldm:after,.veil .vg,.veil .sx,.dock.st .bb:before,.m-center .o1,.m-center .o2,.m-center .o3,.dock.st .ub.big.pri:after{display:none!important}
+.veil .va,.ld-wordmark,.hd em,.orbit,.route,.about .lg,.gem,.gl,.rg,.ob{animation:none!important}
+.ld-wordmark,.hd em{background-position:50% 0}
+.ld .lb i{box-shadow:none}
+.tg{filter:none!important;animation:none!important;box-shadow:0 0 0 7px #2f6bff33!important}
+.sym,.m-center .sym,.sym.talk,.m-center .sym.talk{box-shadow:0 0 0 2px #19b4ff66!important}
+.ub,.ub.wa,.dock.st .ub.big.pri,.dock.m-dock .asst,.dock.m-idle .asst,.pgs i.cur,.qi{box-shadow:0 6px 16px #0006!important}
+.ub.re{box-shadow:inset 0 0 0 1.5px #5b82df!important}.ub.q{box-shadow:none!important}
+.lens,.lens.open{box-shadow:0 16px 32px #0008}
+.plate{box-shadow:8px 10px 0 #7a4a36,0 18px 32px #3b1d1240}
+/* ===== v14 · visual consistente ===== */
+:root{--r:24px}
+h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}
+.panel,.how-l li,.cat,.stc,.legal-terms{border-radius:var(--r)}
+.card{border-radius:var(--r);border-color:#c8905f55;box-shadow:0 10px 24px #3b121233}
+.cs{border-radius:calc(var(--r) - 8px);box-shadow:none}
+.card .cb{display:flex;flex-direction:column;flex:1}.card{display:flex;flex-direction:column}.card .cr{margin-top:auto;padding-top:12px}
+.btn,.btn.g,.add,.rb,.nav .mid,.how-l b{box-shadow:0 4px 12px #3b121233}.btn.ghost{box-shadow:none}
+.nav .mid{box-shadow:0 0 0 5px var(--bg),0 6px 14px #3b121240}
+.sh,.mine .sh{margin-bottom:18px}#local,#about,.mine{scroll-margin-top:110px}
+/* ===== v14 · celular ===== */
+.in,textarea.in{font-size:16px}
+.items,.dr,.pd{overscroll-behavior:contain}
+html:has(.dr.open),html:has(.md.open),html:has(.pvw.open){overflow:hidden}
+@media(max-width:760px){
+.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.cb h3{overflow-wrap:anywhere}
+.sh{margin-top:48px}.mine,.about{margin-top:56px}
+footer{padding-bottom:24px}
+.cbar{left:76px;right:10px;width:auto;bottom:calc(92px + var(--sb));transform:translateY(20px)}
+.cbar.on,.cbar.on:active{transform:none}
+body:has(.dock.m-idle:not(.m-min)) .cbar{opacity:0;pointer-events:none}
+.cbar.on~.toast{bottom:calc(166px + var(--sb))}
+}
+@media(max-width:360px){.cr{flex-wrap:wrap}}
 </style>
 
 </head>
@@ -756,7 +794,7 @@ textarea.in{display:block;box-sizing:border-box;resize:none;min-height:64px;marg
 <h3>5. Conteúdo demonstrativo e responsabilidades</h3>
 <p>Fotos, nomes, preços, endereço, horários, descrições e informações de produtos exibidos no modelo podem ser fictícios e devem ser conferidos pelo estabelecimento antes da publicação. O estabelecimento contratante é responsável pela exatidão das informações comerciais, pela legitimidade dos materiais que fornecer e pelo atendimento aos seus consumidores. A ULTRUM não garante disponibilidade ininterrupta da internet, de plataformas externas ou de serviços de terceiros, mas isso não exclui responsabilidades que não possam ser afastadas pela legislação.</p>
 <h3>6. Segurança e limitações técnicas</h3>
-<p>Podem ser aplicadas medidas técnicas para dificultar cópias casuais, como como o bloqueio de arraste de imagens. Essas medidas não tornam impossível inspecionar ou copiar conteúdo entregue ao navegador. A proteção efetiva depende também de controles de hospedagem, permissões, atualizações, backups, autenticação e monitoramento. Não tente acessar áreas, contas, sistemas ou dados sem autorização.</p>
+<p>Podem ser aplicadas medidas técnicas para dificultar cópias casuais, como o bloqueio de arraste de imagens. Essas medidas não tornam impossível inspecionar ou copiar conteúdo entregue ao navegador. A proteção efetiva depende também de controles de hospedagem, permissões, atualizações, backups, autenticação e monitoramento. Não tente acessar áreas, contas, sistemas ou dados sem autorização.</p>
 <h3>7. Legislação e foro</h3>
 <p>Estes termos serão interpretados conforme as leis da República Federativa do Brasil, especialmente as normas de direitos autorais, software, proteção de dados, Código Civil e Código de Defesa do Consumidor. Fica preservado o foro legalmente competente e, nas relações de consumo, o foro do domicílio do consumidor quando aplicável. Se alguma disposição for considerada inválida, as demais permanecerão em vigor na extensão permitida.</p>
 <p class="legal-notice">Titular dos direitos e controlador dos dados: preencher razão social/nome empresarial, CNPJ/CPF e canal oficial de contato antes da publicação. Última revisão: 30/11/2026.</p>
@@ -809,7 +847,7 @@ const NM=p=>p.tag?"Seu produto carro-chefe":"Nome do seu produto";
 const PH=["Frase saborosa do seu produto aqui!","Massa fofinha e recheio cremoso","Feito com ingredientes selecionados","Do jeito que o seu cliente merece"];
 const RM={matches:false};/* movimento sempre ativo, por decisão do cliente */const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];const ez="cubic-bezier(.2,.8,.2,1)";
 const money=n=>"R$ "+n.toFixed(2).replace(".",",");const byId=id=>P.find(p=>p.id===id);
-$("#bn1").textContent=$("#bn3").textContent=CFG.brand;$("#bn2").textContent=CFG.sub;$("#heroImg").src=IMGU(0);
+$("#bn1").textContent=$("#bn3").textContent=CFG.brand;$("#bn2").textContent=CFG.sub;$("#heroImg").src=IMGU(0);$(".tagc.b").textContent=money(P[0].pr)+" · exemplo";
 let cur="all",busy=false,lastY=0,dirY=1;const cart=new Map();
 /* saudação Brasília */
 function greet(){const h=+new Intl.DateTimeFormat("en-US",{timeZone:"America/Sao_Paulo",hour:"numeric",hour12:false}).format(new Date())%24;return h<12?"Bom dia":h<18?"Boa tarde":"Boa noite"}
@@ -820,10 +858,11 @@ dots($("#orb"),10,48);
 /* horário */
 const DN=["domingo","segunda","terça","quarta","quinta","sexta","sábado"];
 function now(){const p=new Intl.DateTimeFormat("en-US",{timeZone:"America/Sao_Paulo",weekday:"short",hour:"numeric",minute:"numeric",hour12:false}).formatToParts(new Date()),g=t=>p.find(x=>x.type===t).value;return{d:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(g("weekday")),m:(+g("hour")%24)*60+ +g("minute")}}
+function hourRows(){const f=h=>h?`${String(h[0]).padStart(2,"0")}:00 às ${String(h[1]).padStart(2,"0")}:00`:"Fechado",cap=t=>t[0].toUpperCase()+t.slice(1),g=[];[1,2,3,4,5,6,0].forEach(d=>{const t=f(CFG.hours[d]),l=g[g.length-1];l&&l[1]===t?l[2].push(d):g.push(["",t,[d]])});g.forEach(r=>r[0]=cap(DN[r[2][0]])+(r[2].length>1?" a "+DN[r[2][r[2].length-1]]:""));return g}
 let FORCE=null;function paintStatus(){const{d,m}=now(),s=FORCE?[9,18]:CFG.hours[d],open=FORCE?FORCE==="on":s&&m>=s[0]*60&&m<s[1]*60;let nx="";if(!open)for(let k=0;k<8;k++){const dy=(d+k)%7,h=CFG.hours[dy];if(h&&(k>0||m<h[0]*60)){nx=k===0?`Abre hoje às ${h[0]}:00`:k===1?`Abre amanhã às ${h[0]}:00`:`Abre ${DN[dy]} às ${h[0]}:00`;break}}
 const pill=$("#stPill");pill.classList.toggle("off",!open);pill.lastElementChild.textContent=open?"Aberto agora":"Fechado";const c=$("#stCard");c.classList.toggle("off",!open);
 c.innerHTML=open?`<i class="dot"></i><div><b>Aberto agora até ${s[1]}:00</b><span>Faça seu pedido ou venha nos visitar no ponto físico.</span></div>`:`<i class="dot"></i><div><b>Fechado agora · ${nx}</b><span>Você já pode montar seu pedido. Atendemos assim que abrirmos.</span></div>`;
-$("#hrs").innerHTML=[["Segunda a sexta","09:00 às 18:00",[1,2,3,4,5]],["Sábado","09:00 às 14:00",[6]],["Domingo","Fechado",[0]]].map(r=>`<div class="hr ${r[2].includes(d)?"today":""}"><span>${r[0]}</span><b>${r[1]}</b></div>`).join("")}
+$("#hrs").innerHTML=hourRows().map(r=>`<div class="hr ${r[2].includes(d)?"today":""}"><span>${r[0]}</span><b>${r[1]}</b></div>`).join("")}
 paintStatus();setInterval(paintStatus,30000);
 /* cardápio */
 $("#cats").innerHTML=CATS.map(c=>`<button class="cat ${c[0]==="all"?"on":""}" data-k="${c[0]}" aria-pressed="${c[0]==="all"}"><span class="ic"><svg class="i"><use href="#${c[2]}"/></svg></span>${c[1]}</button>`).join("");
@@ -924,12 +963,13 @@ player.onplaying=()=>sym.classList.add("talk");player.onpause=player.onwaiting=(
 function hush(){player.pause();sym.classList.remove("talk")}
 function loadAudio(key,from){return new Promise(res=>{let fin=0,tm;const done=()=>{if(fin)return;fin=1;clearTimeout(tm);player.removeEventListener("loadedmetadata",done);if(from){try{player.currentTime=from}catch(e){}}res()};player.addEventListener("loadedmetadata",done);player.src=urlOf(key);player.load();tm=setTimeout(done,1500)})}
 /* alguns navegadores só liberam o som no primeiro toque: se bloquear, qualquer toque na tela inicia a voz */
-function armGesture(){return new Promise(res=>{const h=$("#bhint"),evs=["pointerdown","touchend","keydown","click"];h.style.display="block";const go=()=>{evs.forEach(e=>document.removeEventListener(e,go,true));h.style.display="none";player.play().catch(()=>{});res()};evs.forEach(e=>document.addEventListener(e,go,true))})}
+let waited=0;/* se o navegador bloquear o som, espera 4 s (uma vez só) e segue sozinho */
+function armGesture(){if(waited)return Promise.resolve();waited=1;return new Promise(res=>{const evs=["pointerdown","touchend","keydown","click"];let t;const end=()=>{clearTimeout(t);evs.forEach(e=>document.removeEventListener(e,go,true));res()};const go=()=>{player.play().catch(()=>{});end()};evs.forEach(e=>document.addEventListener(e,go,true));t=setTimeout(end,4000)})}
 async function speak(key,my,tick,from=0,textMs=6000){
 const has=!!AUD[key],dur=has?(DUR[key]-from):textMs/1000;let fb=!has;aEnded=false;hush();
 if(has){await loadAudio(key,from);if(my!==tok)return false;
 let ok=await player.play().then(()=>true,()=>false);if(my!==tok)return false;
-if(!ok){await armGesture();if(my!==tok)return false;ok=!player.paused}
+if(!ok){await armGesture();if(my!==tok)return false;ok=await player.play().then(()=>true,()=>false);if(my!==tok)return false}
 if(!ok)fb=true}
 return new Promise(res=>{let last=performance.now(),el=0,tail=0,stuck=0,lt=-1;
 const f=n=>{if(my!==tok)return res(false);const dt=Math.min(100,Math.max(0,n-last));last=n;
@@ -1025,8 +1065,10 @@ function startSeq(){if(!snap)snap=new Map([...cart].map(([k,v])=>[k,{...v}]));to
 function endSeq(){tour=false;tok++;sTok++;hush();spotHide();clean();resetCat();lockOff();FORCE=null;paintStatus();$("#fn").value=$("#fo").value="";if(snap){cart.clear();snap.forEach((v,k)=>cart.set(k,v));snap=null;render()}}
 function showStart(){++tok;ti=0;hush();clean();spotHide();mode("center");dock.classList.add("st");$("#blab").textContent="";$("#bcnt").textContent="";$("#bhint").style.display="none";$("#trg").classList.remove("on");setProg(0,0);paintRecap(false);
 $("#bt").innerHTML='<span class="eb"><i></i>Apresentação guiada · cerca de 1 minuto</span><span class="hd">Pronto(a) para um <em>novo nível</em>?</span><span class="sb">Veja como a sua marca ganha uma presença digital que impressiona e vende, com a nossa assistente guiando você, passo a passo.</span>';
-let on=0;setBtns([{l:"Iniciar apresentação",cls:"ub big pri",ic:"i-play",fn:()=>{if(on)return;on=1;begin()}},{l:"Explorar sozinho(a)",fn:goIdle,cls:"ub q"}]);beat()}
-function begin(){sfx.init();let d=0;const done=()=>{if(d)return;d=1;try{player.pause()}catch(e){}player.muted=false;preview().then(r=>{if(r)enter(0)})};try{player.muted=true;player.src=urlOf("intro");const r=player.play();r&&r.then?r.then(done,done):done()}catch(e){done()}setTimeout(done,900)}
+let on=0;setBtns([{l:"Iniciar apresentação",cls:"ub big pri",ic:"i-play",fn:()=>{if(on)return;on=1;begin()}}]);beat()}
+/* o toque em "Iniciar" toca um silêncio com som ligado: libera o mesmo player para a voz depois */
+function unlock(){try{const n=800,b=new Uint8Array(44+n),v=new DataView(b.buffer),w=(o,t)=>[...t].forEach((c,i)=>b[o+i]=c.charCodeAt(0));w(0,"RIFF");v.setUint32(4,36+n,true);w(8,"WAVEfmt ");v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,8000,true);v.setUint32(28,8000,true);v.setUint16(32,1,true);v.setUint16(34,8,true);w(36,"data");v.setUint32(40,n,true);b.fill(128,44);player.muted=false;player.src=URL.createObjectURL(new Blob([b],{type:"audio/wav"}));player.play().catch(()=>{})}catch(e){}}
+function begin(){sfx.init();unlock();preview().then(r=>{if(r)enter(0)})}
 function redo(){sfx.init();if(!tour)startSeq();enter(1)}
 function goIdle(){endSeq();document.documentElement.classList.remove("lock");document.body.classList.remove("touring");wT=null;if(matchMedia("(hover:hover)").matches)setTimeout(()=>toast("Use o rolador do mouse para explorar o site"),900);mode("idle");$("#bhint").style.display="none";$("#trg").classList.remove("on");$("#bt").innerHTML="Gostou do modelo? <b>Vamos criar o seu site.</b>";
 setBtns([{l:"Falar no WhatsApp",href:WA(),cls:"ub wa",ic:"i-wa"},{l:"Rever o tour",fn:redo,cls:"ub re"}]);beat();
@@ -1036,7 +1078,7 @@ addEventListener("keydown",e=>{if(e.key!=="Escape"||tour)return;closeP();drawer(
 
 
 (()=>{const p=$("#ldp"),t=$("#ldt"),M=["Preparando a sua apresentação","Montando a vitrine",document.documentElement.dataset.device==="desktop"?"Ajustando à sua tela":"Ajustando ao seu celular","Tudo pronto"],t0=performance.now();let k=-1;
-const f=n=>{if(!$("#ld"))return;const x=Math.min(1,(n-t0)/2900),e=1-Math.pow(1-x,2.2),j=Math.min(3,Math.floor(x*4));p.textContent=Math.round(e*100)+"%";if(j!==k){k=j;t.textContent=M[j];t.animate([{opacity:0,transform:"translateY(6px)"},{opacity:1,transform:"none"}],{duration:400,easing:ez})}requestAnimationFrame(f)};requestAnimationFrame(f)})();
+const f=n=>{if(!$("#ld"))return;const x=Math.min(1,(n-t0)/1300),e=1-Math.pow(1-x,2.2),j=Math.min(3,Math.floor(x*4));p.textContent=Math.round(e*100)+"%";if(j!==k){k=j;t.textContent=M[j];t.animate([{opacity:0,transform:"translateY(6px)"},{opacity:1,transform:"none"}],{duration:400,easing:ez})}requestAnimationFrame(f)};requestAnimationFrame(f)})();
 /* menu de fala: desliza para o lado livre, nunca por cima do destaque */
 let dsT=0;function dockSide(){if(!tour||innerWidth<900||!dock.classList.contains("m-dock"))return;const W=innerWidth,as=dock.querySelector(".asst");let r=null;
 if(dr.classList.contains("open"))r=dr.getBoundingClientRect();else{const e=spG&&spG();if(e)r=e.getBoundingClientRect()}
@@ -1052,7 +1094,7 @@ addEventListener("wheel",e=>{if(tour||e.ctrlKey||e.deltaY===0)return;if(e.target
 e.preventDefault();const mx=document.documentElement.scrollHeight-innerHeight;wT=Math.max(0,Math.min(mx,(wT==null?scrollY:wT)+e.deltaY*(e.deltaMode===1?32:e.deltaMode===2?innerHeight:1)));if(!wR)wR=requestAnimationFrame(wf)},{passive:false});
 function wf(){wR=0;if(wT==null||scrolling||tour){wT=null;return}const d=wT-scrollY;if(Math.abs(d)<.6){scrollTo(0,wT);wT=null;return}scrollTo(0,scrollY+d*.15);wR=requestAnimationFrame(wf)}
 /* abertura: só o nome ULTRUM; some assim que a página carrega (mín. 1,3 s · máx. 2,6 s) */
-Promise.race([Promise.all([wait(3000),new Promise(r=>document.readyState==="complete"?r():addEventListener("load",r,{once:true}))]),wait(4200)]).then(()=>{startSeq();showStart();$("#ld").classList.add("out");setTimeout(()=>$("#ld").remove(),950)});
+Promise.race([Promise.all([wait(1400),new Promise(r=>document.readyState==="complete"?r():addEventListener("load",r,{once:true}))]),wait(2600)]).then(()=>{startSeq();showStart();$("#ld").classList.add("out");setTimeout(()=>$("#ld").remove(),950)});
 render();onScroll();
 
 
@@ -1078,6 +1120,11 @@ $("#fn").addEventListener("keydown",e=>{if(e.key==="Enter"&&!$("#send").disabled
 new MutationObserver(ms=>ms.forEach(m=>{const el=m.target,was=(m.oldValue||"").split(" ").includes("open"),is=el.classList.contains("open");if(was===is||tour)return;
 if(is){ret=ret||document.activeElement;bg().forEach(x=>x&&x.setAttribute("inert",""));const f=el.querySelector("input,button:not([disabled])");setTimeout(()=>f&&f.focus({preventScroll:true}),80)}
 else if(!["#pvw","#md","#dr"].some(s=>$(s).classList.contains("open"))){bg().forEach(x=>x&&x.removeAttribute("inert"));ret&&ret.isConnected&&ret.focus({preventScroll:true});ret=null}})).observe(document.body,{subtree:true,attributes:true,attributeFilter:["class"],attributeOldValue:true})})();
+/* botão voltar fecha a janela aberta em vez de sair do site */
+(()=>{const S=["#pvw","#md","#dr"],ov=()=>S.some(q=>$(q).classList.contains("open"));
+const mo=new MutationObserver(()=>{if(tour)return;try{if(ov()){if(history.state!=="ov")history.pushState("ov","")}else if(history.state==="ov")history.back()}catch(e){}});
+S.forEach(q=>mo.observe($(q),{attributes:true,attributeFilter:["class"]}));
+addEventListener("popstate",()=>{if(!tour&&ov()){closeP();drawer(false);$("#pvw").classList.remove("open")}})})();
 /* arrastar o modal para baixo (celular) */
 (()=>{let y0=0,dy=0,on=0;const pv=$(".pv");pv.addEventListener("pointerdown",e=>{if(innerWidth>760||e.pointerType==="mouse"||e.target.closest("button"))return;on=1;y0=e.clientY;dy=0;pv.setPointerCapture(e.pointerId)});
 pv.addEventListener("pointermove",e=>{if(!on)return;dy=Math.max(0,e.clientY-y0);pd.style.transition="none";pd.style.transform=`translateY(${dy}px)`});
@@ -1101,7 +1148,7 @@ r.innerHTML=done?'<div class="qh">O que o seu site terá</div>'+QL.map((x,i)=>`<
 
 /* ===== proteção: só cliques nos botões (e digitar o nome no pedido) ===== */
 (()=>{const inField=e=>e.target&&e.target.closest&&e.target.closest("input,textarea");
-["contextmenu","selectstart","dragstart","copy","cut"].forEach(ev=>document.addEventListener(ev,e=>{if(inField(e)&&ev!=="contextmenu"&&ev!=="dragstart")return;e.preventDefault()},true));
+["contextmenu","selectstart","dragstart","copy","cut"].forEach(ev=>document.addEventListener(ev,e=>{if(inField(e)&&ev!=="dragstart")return;e.preventDefault()},true));
 addEventListener("keydown",e=>{const k=(e.key||"").toLowerCase(),c=e.ctrlKey||e.metaKey;
 if(k==="f12"||(c&&e.shiftKey&&["i","j","c","k"].includes(k))||(c&&e.altKey&&["i","j","c","u"].includes(k))||(c&&["u","s","p"].includes(k))||(c&&["a","c","x"].includes(k)&&!inField(e)))e.preventDefault()},true);
 document.addEventListener("mousedown",e=>{if(e.detail>1&&!inField(e))e.preventDefault()},true)})();
@@ -1121,7 +1168,7 @@ $("#cbar").onclick=()=>drawer(true);
 document.addEventListener("auxclick",no,true);
 document.addEventListener("mousedown",e=>{if(e.button!==0)no(e)},true);
 document.addEventListener("mouseup",e=>{if(e.button!==0)no(e)},true);
-window.oncontextmenu=document.oncontextmenu=()=>false;
+window.oncontextmenu=document.oncontextmenu=e=>!!(e.target.closest&&e.target.closest("input,textarea"));
 addEventListener("keydown",e=>{if(e.key==="ContextMenu"||(e.shiftKey&&e.key==="F10"))no(e)},true)})();
 </script>
 </body>
